@@ -12,4 +12,14 @@ p{
 }
 button{
     color: #783c3c;
+
+
+.con{
+    display: flex;
+    gap: 10%;
+}
+
+.bn{
+    width: 100%;
+    text-align: center;
 }
